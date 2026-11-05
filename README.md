@@ -1,4 +1,4 @@
-# 🛡️Entra ID Identity and Access Administrator Labs (Video)
+# 🛡️Entra ID IAM Hands-on Labs (Video)
 
 This repo tracks my hands-on progress through Entra ID labs as I focus on building skills in Identity and Access Management (IAM) with Microsoft Entra (formerly Azure AD). Each lab includes a video walkthrough.
 
