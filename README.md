@@ -44,7 +44,7 @@ I created and tested a Conditional Access policy in Azure Entra ID that blocked 
 
 ---
 
-## 🔐 Priviledge Access Management
+## 🔐 Privilege Access Management
 
 ### 💻 Assign Azure resource roles in Privileged Identity Management (PIM)
 **What I did:**
