@@ -167,7 +167,7 @@ Reviewed and updated tenant settings in Microsoft Entra ID, including branding, 
 
 ### 💻 Assigning licenses using group membership
 **What I did:**
-Created a security group, configuring group-based licensing, added users to the group, and verified that licenses were automatically assigned through Microsoft Entra ID.
+Created a security group, configured group-based licensing, added users to the group, and verified that licenses were automatically assigned through Microsoft Entra ID.
 
 📺 [Watch the walkthrough](https://youtu.be/VdlrKvIEMck)
 
