@@ -177,7 +177,7 @@ Created a security group, configured group-based licensing, added users to the g
 
 ### 💻 Add Guest Users to the Directory
 **What I did:**
-Added guest accounts to Microsoft Entra ID, managed their roles, licenses, and account status, and verified guest access in the directory.
+Added B2B guest users to the directory and verified their access.
 
 📺 [Watch the walkthrough](https://youtu.be/E7AwPUYb9CE)
 
