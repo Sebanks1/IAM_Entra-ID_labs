@@ -99,7 +99,7 @@ Implemented access management for apps in Azure AD (Entra ID) by assigning users
 
 ### 💻 Create and manage a catalog of resources in Microsoft Entra entitlement management
 **What I did:**
-Created and managed a catalog of resources in Microsoft Entra Entitlement Management by setting up access packages, defining resource roles, and organizing groups, apps, and Saleforce sites into a catalog to support automated access requests and governance.
+Created and managed a catalog of resources in Microsoft Entra Entitlement Management by setting up access packages, defining resource roles, and organizing groups, apps, and Salesforce sites into a catalog to support automated access requests and governance.
 
 📺 [Watch the walkthrough](https://youtu.be/XY-syeBJZJA?si=YK_EquH_GIEi2wmO)
 
@@ -139,7 +139,7 @@ Developed and executed Kusto Query Language (KQL) queries in Microsoft Sentinel 
 
 ---
 
-### 💻 Monitor and managed security posture with Identity Secure Score
+### 💻 Monitored and managed security posture with Identity Secure Score
 **What I did:**
 Navigated to Identity Secure Score in the Entra admin portal, reviewed the current score and historical trends, identified improvement recommendations, and prioritized changes to enhance overall identity security.
 
