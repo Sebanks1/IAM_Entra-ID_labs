@@ -177,7 +177,7 @@ Created a security group, configuring group-based licensing, added users to the 
 
 ### 💻 Add Guest Users to the Directory
 **What I did:**
-Created user accounts in Microsoft Entra ID, assigned roles and licenses, reset passwords, enabled and disabled accounts, and verified changes through the Azure portal.
+Added guest accounts to Microsoft Entra ID, managed their roles, licenses, and account status, and verified guest access in the directory.
 
 📺 [Watch the walkthrough](https://youtu.be/E7AwPUYb9CE)
 
