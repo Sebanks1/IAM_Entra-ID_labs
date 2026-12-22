@@ -64,6 +64,22 @@ Configured Privileged Identity Management (PIM) for Microsoft Entra roles by set
 
 ## 🔐 Federation & App Access (SAML_OpenID_OAuth 2.0)
 
+### 💻 Configure SAML 2.0 Single Sign-On (SSO)
+**What I did:**
+Set up SAML SSO between Microsoft Entra ID and a test service provider by creating a non-gallery enterprise application, entering the Entity ID and Reply URL, adding a custom claim, reviewing the signing certificate and federation metadata, assigning a test user, and confirming a successful test sign-in.
+
+📺 [Watch the walkthrough](https://youtu.be/fk7vCcdimlk) | 📄 [Read the lab document (PDF)](docs/SAML_SSO_Enterprise_Application_Lab.pdf)
+
+---
+
+### 💻 Register an OAuth 2.0 / OIDC Application
+**What I did:**
+Registered a single-tenant application in Microsoft Entra ID with a redirect URI, a client secret with a 180-day expiration, and least-privilege delegated permissions (openid, profile, email, User.Read). Granted admin consent and added email and name claims to the ID token.
+
+📺 [Watch the walkthrough](https://youtu.be/ivITmauDFIA) | 📄 [Read the lab document (PDF)](docs/OAuth_OIDC_App_Registration_Lab.pdf)
+
+---
+
 ### 💻 Add a Federated Identity Provider
 **What I did:**
 Configured Azure AD to add a federated identity provider by connecting an external service (like Google), setting up Azure AD B2C settings, and enabling conditional access for external users.
